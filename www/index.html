@@ -964,6 +964,19 @@ body.net-gated *{animation-play-state:paused !important}
   </div>
 </div>
 
+<!-- ================= EXIT / RESUME ================= -->
+<div class="overlay hidden" id="exitOverlay">
+  <div class="win-card">
+    <div class="crown-big">🚪</div>
+    <h2 id="exitTitle">Exit?</h2>
+    <p id="exitText"></p>
+    <div class="win-actions">
+      <button class="big-btn main" id="exitYesBtn" data-i18n="exitWord">Exit</button>
+      <button class="big-btn ghost" id="exitNoBtn" data-i18n="resumeWord">Resume</button>
+    </div>
+  </div>
+</div>
+
 <!-- ================= ZOOM LENS (MAGNIFIER) ================= -->
 <div class="zoom-lens hidden" id="zoomLens" role="dialog" aria-label="Zoom lens">
   <div class="zoom-lens-head">
@@ -8150,7 +8163,8 @@ en:{tagline:'Pick a picture, choose a color, and tap every part with the same nu
  colorX:'Color', left:'left', pickFirst:'Pick a color first!', pickUnfinished:'Pick a color that still has parts left!',
  lookPart:'Look — this part needs color {n}!', needPart:'This part needs color {n}.', nowColor:'Now color {n}.',
  praise:['Great job!','Super!','Well done!','Lovely!','Brilliant!','Amazing!','Perfect!','You did it!'],
- encourage:['Almost! Try again.','Not that one — check the number.','Look at the number and retry!']},
+ encourage:['Almost! Try again.','Not that one — check the number.','Look at the number and retry!'],
+ exitLevelTitle:'Leave this picture?', exitLevelText:'Go back to the gallery? Your coloring progress is saved.', exitAppTitle:'Exit RangBharo?', exitAppText:'Close the app?', exitWord:'Exit', resumeWord:'Resume'},
 hi:{tagline:'एक तस्वीर चुनो, एक रंग चुनो, और उसी नंबर वाले हर हिस्से पर टैप करो। सारे हिस्से भरो और तस्वीर पूरी करो!',
  step1:'नीचे एक रंग चुनो', step2:'उसी नंबर वाले हिस्सों पर टैप करो', step3:'पूरा करो और सितारे पाओ',
  search:'तस्वीरें खोजो…', random:'कोई भी दिखाओ!', sideEasy:'आसान', sideHard:'कठिन', sideAll:'सभी तस्वीरें', freePill:'स्पेशल तस्वीरें मुफ़्त खुलती हैं — बस विज्ञापन देखो', specialWord:'स्पेशल', catSpecial:'⭐ स्पेशल', specialBadge:'⭐ स्पेशल', watchAd:'विज्ञापन देखो', unlockTitle:'तस्वीर बंद है', seqDesc:'इससे पहले वाली तस्वीर पूरी करके इसे मुफ़्त खोलो — या छोटा विज्ञापन देखकर अभी खोलो।', specialDesc:'यह स्पेशल तस्वीर मुफ़्त है — छोटा विज्ञापन देखकर इसे खोलो। कोई भुगतान कभी नहीं।', playPrev:'पिछली तस्वीर खेलो', claim:'इनाम लो', rewardedNote:'रिवॉर्ड विज्ञापन — असली ऐप में यहाँ Unity का रिवॉर्ड विज्ञापन चलेगा।', hintsAdded:'+3 इशारे मिल गए!', unlockedAd:'खुल गया — मज़े करो!', pictures:'तस्वीरें', finished:'पूरी हुईं', starsEarned:'सितारे मिले', loadMore:'और तस्वीरें दिखाओ',
@@ -8173,7 +8187,8 @@ hi:{tagline:'एक तस्वीर चुनो, एक रंग चुन�
  colorX:'रंग', left:'बचे', pickFirst:'पहले एक रंग चुनो!', pickUnfinished:'ऐसा रंग चुनो जिसके हिस्से बचे हों!',
  lookPart:'देखो — इस हिस्से में रंग {n} चाहिए!', needPart:'इस हिस्से में रंग {n} चाहिए।', nowColor:'अब रंग {n} भरो।',
  praise:['बहुत बढ़िया!','शाबाश!','वाह!','कमाल!','ज़बरदस्त!','बहुत सुंदर!','एकदम सही!','तुमने कर दिखाया!'],
- encourage:['बस थोड़ा और! फिर कोशिश करो।','यह वाला नहीं — नंबर देखो।','नंबर देखकर फिर कोशिश करो!']},
+ encourage:['बस थोड़ा और! फिर कोशिश करो।','यह वाला नहीं — नंबर देखो।','नंबर देखकर फिर कोशिश करो!'],
+ exitLevelTitle:'यह तस्वीर छोड़ें?', exitLevelText:'गैलरी वापस जाएँ? आपकी रंग भरने की प्रगति सहेजी गई है।', exitAppTitle:'RangBharo बंद करें?', exitAppText:'ऐप बंद करें?', exitWord:'बाहर जाएँ', resumeWord:'जारी रखें'},
 es:{tagline:'Elige una imagen, elige un color y toca cada parte con ese número. ¡Rellénalas todas para terminar la obra!',
  step1:'Elige un color abajo', step2:'Toca las partes con ese número', step3:'Termina y gana estrellas',
  search:'Buscar imágenes…', random:'¡Sorpréndeme!', sideEasy:'Fácil', sideHard:'Difícil', sideAll:'Todas las imágenes', freePill:'Las imágenes especiales se desbloquean gratis: solo mira un anuncio', specialWord:'Especial', catSpecial:'⭐ Especial', specialBadge:'⭐ Especial', watchAd:'Ver anuncio', unlockTitle:'Imagen bloqueada', seqDesc:'Termina la imagen anterior para desbloquearla gratis, o mira un anuncio corto y desbloquéala ahora.', specialDesc:'Esta imagen especial es gratis: mira un anuncio corto para desbloquearla. Sin pagos, nunca.', playPrev:'Jugar imagen anterior', claim:'Reclamar recompensa', rewardedNote:'Anuncio con recompensa: en la app real aquí se reproduce un anuncio recompensado de Unity.', hintsAdded:'¡+3 pistas añadidas!', unlockedAd:'¡Desbloqueado! ¡A disfrutar!', pictures:'imágenes', finished:'terminadas', starsEarned:'estrellas ganadas', loadMore:'Cargar más imágenes',
@@ -9699,6 +9714,85 @@ $('backBtn').addEventListener('click', function(){
   renderGallery();
   window.scrollTo({top:0, behavior:'smooth'});
 });
+
+/* ================= Back button ================= */
+/* Android back button: the app must NEVER exit on one back press
+   (one press while colouring closed the whole app to the phone
+   home screen with no prompt). Native: Capacitor App backButton
+   listener. Web (Pages test site): a history pushState trap runs
+   the same logic instead of navigating away.
+   - A dialog/overlay is open -> back closes the top one.
+   - Colouring a picture -> Exit/Resume dialog (Exit = gallery).
+   - Gallery -> Exit/Resume dialog (Exit = close the app).
+   - Net-gate overlay showing -> ignore (the gate must stay). */
+var webExitAllowed = false;
+var exitMode = 'app';
+function exitToGallery(){
+  closeZoomLens();
+  document.body.classList.remove('in-game');
+  $('gameScreen').classList.add('hidden');
+  $('galleryScreen').classList.remove('hidden');
+  renderGallery();
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+function anyOverlayOpen(){
+  var ids=['zoomLens','winOverlay','unlockOverlay','settingsOverlay','loopOverlay','updateOverlay','exitOverlay'];
+  for(var i=0;i<ids.length;i++){
+    var el=$(ids[i]);
+    if(el && !el.classList.contains('hidden')) return ids[i];
+  }
+  return null;
+}
+function closeTopOverlay(){
+  var id=anyOverlayOpen();
+  if(!id) return false;
+  if(id==='zoomLens'){ closeZoomLens(); }
+  else if(id==='unlockOverlay'){ closeUnlock(); }
+  else $(id).classList.add('hidden');
+  return true;
+}
+function showExitDialog(level){
+  $('exitTitle').textContent = t(level ? 'exitLevelTitle' : 'exitAppTitle');
+  $('exitText').textContent = t(level ? 'exitLevelText' : 'exitAppText');
+  exitMode = level ? 'level' : 'app';
+  $('exitOverlay').classList.remove('hidden');
+}
+function exitApp(){
+  var capApp=(window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.App) || null;
+  if(capApp && capApp.exitApp){ capApp.exitApp(); return; }
+  /* Web fallback: allow the trapped history entry to be left. */
+  webExitAllowed=true;
+  history.back();
+}
+function handleBackButton(){
+  var gate=$('netGate');
+  if(gate && gate.classList.contains('show')) return;
+  if(closeTopOverlay()) return;
+  if(!$('gameScreen').classList.contains('hidden')){ showExitDialog(true); }
+  else { showExitDialog(false); }
+}
+$('exitYesBtn').addEventListener('click', function(){
+  $('exitOverlay').classList.add('hidden');
+  if(exitMode==='level'){ exitToGallery(); } else { exitApp(); }
+});
+$('exitNoBtn').addEventListener('click', function(){ $('exitOverlay').classList.add('hidden'); });
+(function(){
+  var capApp=(window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.App) || null;
+  if(capApp && capApp.addListener){ capApp.addListener('backButton', function(){ handleBackButton(); }); return; }
+  /* Web fallback: trap one history entry on boot. A back press pops
+     it and runs the same logic, then re-pushes the trap — the page
+     never navigates away unless the user confirmed Exit
+     (webExitAllowed). */
+  try{
+    history.pushState({rangbharoTrap:1}, '');
+    window.addEventListener('popstate', function(){
+      if(webExitAllowed) return;
+      handleBackButton();
+      try{ history.pushState({rangbharoTrap:1}, ''); }catch(e){}
+    });
+  }catch(e){}
+})();
+
 function syncSoundUI(){
   $('soundBtn').textContent = soundOn ? '🔊' : '🔇';
   $('setSound').setAttribute('aria-pressed', soundOn ? 'true' : 'false');
